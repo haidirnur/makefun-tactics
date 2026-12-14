@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Banner Tactics — turn-based tactics on a burning grid</title>
+<meta name="description" content="Command six heroes across three battlefields: move on the grid, read the damage forecast, use cover, hills and flanks, and fell the Cinder Warlord.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0c0e13; }
+  body { display: grid; place-items: center; }
+  #game {
+    width: min(100vw, 177.78vh); height: min(56.25vw, 100vh);
+    display: block; touch-action: none; cursor: pointer;
+    box-shadow: 0 0 60px rgba(255, 140, 40, 0.14);
+  }
+  #status {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"
+  aria-label="Ember Banner Tactics: a turn-based tactics game. Click a hero, move on blue tiles, check the forecast, then strike a foe in the red attack band. Keyboard: arrows and Enter, Tab next hero, Q ability, E end turn, H help."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
